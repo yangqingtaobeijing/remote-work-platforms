@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(mv requirements.md /tmp/requirements_backup.md)",
+      "Bash(mv /tmp/requirements_backup.md ./requirements.md)",
+      "Bash(mv .claude /tmp/.claude_backup)"
+    ]
+  }
+}
